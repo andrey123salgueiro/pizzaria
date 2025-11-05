@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍕 [Nome da Pizzaria] - Locação para Eventos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <style>
+        /* CSS Específico para a página de Eventos para destacar o formulário */
+        .formulario-contato {
+            max-width: 600px;
+            margin: 30px auto;
+            text-align: left;
+            padding: 30px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #fff;
+        }
+        .formulario-contato label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        .formulario-contato input[type="text"],
+        .formulario-contato input[type="email"],
+        .formulario-contato textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .formulario-contato textarea {
+            resize: vertical;
+        }
+        .formulario-contato button {
+            width: 100%;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <h1>PIZZARIA [NOME]</h1>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pedidos.html">Pedir Online</a></li>
+                <li><a href="rodizio.html">Rodízios</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="eventos-locacao">
+            <h2>Reserve Nosso Espaço para o Seu Evento</h2>
+            <p class="subtitle">Aniversários, confraternizações, eventos corporativos. O ambiente perfeito com o melhor buffet de pizzas!</p>
+
+            <div class="detalhes-espaco">
+                <h3>O que oferecemos:</h3>
+                <ul>
+                    <li>Capacidade para até **80 convidados**.</li>
+                    <li>Área reservada com conforto e privacidade.</li>
+                    <li>Pacotes de Rodízio Exclusivo e Buffet Personalizado.</li>
+                    <li>Equipe de atendimento dedicada ao seu evento.</li>
+                </ul>
+                <img src="espaco_eventos_ia.jpg" alt="Foto do espaço de locação para eventos gerada por IA" style="max-width: 100%; height: auto; border-radius: 8px; margin-top: 20px;">
+                <p style="margin-top: 10px;">*Imagem ilustrativa de nosso espaço, criada com inteligência artificial para inspirar seu evento.</p>
+            </div>
+
+            <div class="formulario-contato">
+                <h3>Solicitar Orçamento</h3>
+                <form action="/enviar-orcamento" method="POST">
+                    <label for="nome">Seu Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    <label for="email">Seu E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="telefone">Telefone:</label>
+                    <input type="text" id="telefone" name="telefone">
+                    
+                    <label for="tipo_evento">Tipo de Evento:</label>
+                    <input type="text" id="tipo_evento" name="tipo_evento">
+
+                    <label for="detalhes">Detalhes (Data preferencial, N.º de Pessoas):</label>
+                    <textarea id="detalhes" name="detalhes" rows="5" required></textarea>
+
+                    <button type="submit" class="btn-cta">ENVIAR SOLICITAÇÃO</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contato">
+        <div class="footer-content">
+            <p>&copy; 2025 Pizzaria [Nome]. Todos os direitos reservados.</p>
+            <p>Endereço: Rua Principal, 123 | Telefone: (00) 1234-5678</p>
+            <div class="social-media">
+                <a href="#">[Ícone Instagram]</a>
+                <a href="#">[Ícone WhatsApp]</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

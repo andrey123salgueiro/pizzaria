@@ -1,0 +1,231 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif; /* Considere usar Google Fonts para algo mais temático! */
+}
+
+/* VARIÁVEIS DE CORES TEMA PIZZARIA */
+:root {
+    --cor-primaria: #CC0000; /* Vermelho Pizza */
+    --cor-secundaria: #FFCC00; /* Amarelo Queijo/Massa */
+    --cor-fundo: #F5F5F5;
+    --cor-texto-escuro: #333;
+    --cor-texto-claro: #FFFFFF;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto-escuro);
+    line-height: 1.6;
+}
+
+/* GERAL */
+h1, h2, h3 {
+    color: var(--cor-primaria);
+    margin-bottom: 15px;
+}
+section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+/* 1. CABEÇALHO */
+.header {
+    background-color: var(--cor-texto-escuro);
+    color: var(--cor-texto-claro);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky; /* Fixo no topo ao rolar */
+    top: 0;
+    z-index: 1000;
+}
+.logo h1 {
+    color: var(--cor-texto-claro);
+    font-size: 1.8em;
+}
+.nav-menu ul {
+    list-style: none;
+    display: flex;
+}
+.nav-menu ul li a {
+    color: var(--cor-texto-claro);
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    transition: background-color 0.3s;
+}
+.nav-menu ul li a:hover {
+    background-color: var(--cor-primaria);
+    border-radius: 5px;
+}
+
+/* 2. BOTÕES DE AÇÃO (CTA) */
+.btn-cta, .btn-secundario {
+    display: inline-block;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+.btn-cta {
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto-claro);
+    border: 2px solid var(--cor-primaria);
+    font-size: 1.1em;
+}
+.btn-cta:hover {
+    background-color: #A00000; /* Vermelho mais escuro */
+    transform: scale(1.05);
+}
+.btn-secundario {
+    background-color: transparent;
+    color: var(--cor-primaria);
+    border: 2px solid var(--cor-primaria);
+}
+.btn-secundario:hover {
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto-claro);
+}
+
+/* 3. SEÇÃO PRINCIPAL (HERO) */
+.hero {
+    background: url('pizza_hero_ia.jpg') center/cover no-repeat; /* Use uma das suas fotos IA aqui! */
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+.hero::before { /* Camada escura para melhorar a leitura do texto */
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+.hero-content {
+    color: var(--cor-texto-claro);
+    z-index: 1;
+}
+.hero-content h2 {
+    font-size: 3em;
+    margin-bottom: 10px;
+    color: var(--cor-secundaria); /* Amarelo em destaque */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+.hero-content p {
+    font-size: 1.2em;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+/* 4. DESTAQUES / SERVIÇOS */
+.destaques {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 5%;
+    background-color: var(--cor-texto-claro);
+}
+.destaque-item {
+    width: 45%;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* 5. CARDS DE PIZZAS */
+.produtos {
+    background-color: var(--cor-fundo);
+}
+.card-container {
+    display: flex;
+    flex-wrap: wrap; /* Permite que os cards quebrem a linha */
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+.pizza-card {
+    background-color: var(--cor-texto-claro);
+    width: 300px; /* Largura base do card */
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s;
+    text-align: left;
+}
+.pizza-card:hover {
+    transform: translateY(-5px);
+}
+.pizza-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.pizza-card h4 {
+    padding: 15px 15px 0;
+    font-size: 1.4em;
+    color: var(--cor-texto-escuro);
+}
+.pizza-card p {
+    padding: 5px 15px 15px;
+    color: #666;
+}
+
+/* 6. RODAPÉ */
+.footer {
+    background-color: var(--cor-texto-escuro);
+    color: #ccc;
+    padding: 30px 5%;
+    text-align: center;
+}
+.footer a {
+    color: var(--cor-secundaria);
+    margin: 0 10px;
+    text-decoration: none;
+}
+.social-media a {
+    font-size: 1.5em; /* Para ícones de redes sociais */
+    margin: 0 5px;
+}
+
+/* 7. MEDIA QUERIES (RESPONSIVIDADE PARA TELAS MENORES) */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+    }
+    .nav-menu ul {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 10px;
+    }
+    .nav-menu ul li {
+        width: 100%;
+        text-align: center;
+    }
+    .hero-content h2 {
+        font-size: 2em;
+    }
+    .destaques {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .destaque-item {
+        width: 100%;
+    }
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .pizza-card {
+        width: 90%; /* Ocupa mais espaço em telas menores */
+    }
+}
