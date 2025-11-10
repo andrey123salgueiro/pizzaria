@@ -11,7 +11,7 @@
     --cor-primaria: #CC0000; /* Vermelho Pizza */
     --cor-secundaria: #FFCC00; /* Amarelo Queijo/Massa */
     --cor-fundo: #F5F5F5;
-    --cor-texto-escuro: #333;
+    --cor-texto-escuro: #232222;
     --cor-texto-claro: #FFFFFF;
 }
 
@@ -44,9 +44,13 @@ section {
     z-index: 1000;
 }
 .logo h1 {
-    color: var(--cor-texto-claro);
-    font-size: 1.8em;
-}
+    font-size: 2.5em;
+    margin: 0;
+    color: #f1a208;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.8);
+    font-weight: bold;
+  }
+  
 .nav-menu ul {
     list-style: none;
     display: flex;
@@ -95,7 +99,7 @@ section {
 
 /* 3. SEÇÃO PRINCIPAL (HERO) */
 .hero {
-    background: url('pizza_hero_ia.jpg') center/cover no-repeat; /* Use uma das suas fotos IA aqui! */
+    
     height: 60vh;
     display: flex;
     justify-content: center;
